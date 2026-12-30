@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "omentor-ai": {
+      "type": "http",
+      "url": "https://omentorai.oriento.tech/mcp/v1"
+    }
+  }
+}

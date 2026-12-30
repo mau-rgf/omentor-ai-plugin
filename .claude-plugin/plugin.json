@@ -1,0 +1,13 @@
+{
+  "name": "omentor-ai",
+  "displayName": "omentor.ai",
+  "version": "0.2.0",
+  "description": "Equipe de IA para análise empresarial, comercial, financeira e de marketing.",
+  "author": {
+    "name": "omentor.ai"
+  },
+  "homepage": "https://omentorai.oriento.tech/mcp/ajuda",
+  "icon": "./assets/icone.png",
+  "license": "Proprietary",
+  "privacyPolicyUrl": "https://omentorai.oriento.tech/mcp/privacidade"
+}
